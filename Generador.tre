@@ -1,0 +1,78 @@
+ÀÄGenerador
+   ÃÄMAIN  0/156  Ram=2
+   ³  ÃÄ@cinit1  (Inline)  Ram=0
+   ³  ÃÄ@cinit2  (Inline)  Ram=0
+   ³  ÃÄglcd_init  0/124  Ram=1
+   ³  ³  ÃÄglcd_writeByte  0/76  Ram=2
+   ³  ³  ÃÄglcd_writeByte  0/76  Ram=2
+   ³  ³  ÃÄglcd_writeByte  0/76  Ram=2
+   ³  ³  ÃÄglcd_writeByte  0/76  Ram=2
+   ³  ³  ÃÄglcd_writeByte  0/76  Ram=2
+   ³  ³  ÃÄglcd_writeByte  0/76  Ram=2
+   ³  ³  ÃÄglcd_writeByte  0/76  Ram=2
+   ³  ³  ÃÄglcd_writeByte  0/76  Ram=2
+   ³  ³  ÃÄglcd_writeByte  0/76  Ram=2
+   ³  ³  ÃÄglcd_writeByte  0/76  Ram=2
+   ³  ³  ÀÄglcd_fillScreen  0/106  Ram=4
+   ³  ³     ÃÄglcd_writeByte  0/76  Ram=2
+   ³  ³     ÃÄglcd_writeByte  0/76  Ram=2
+   ³  ³     ÃÄglcd_writeByte  0/76  Ram=2
+   ³  ³     ÃÄglcd_writeByte  0/76  Ram=2
+   ³  ³     ÃÄglcd_writeByte  0/76  Ram=2
+   ³  ³     ÀÄglcd_writeByte  0/76  Ram=2
+   ³  ÃÄdibujar_menu  0/314  Ram=20
+   ³  ³  ÃÄglcd_fillScreen  0/106  Ram=4
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄglcd_rect  0/182  Ram=11
+   ³  ³  ³  ÃÄglcd_pixel  0/212  Ram=7
+   ³  ³  ³  ³  ÃÄglcd_writeByte  0/76  Ram=2
+   ³  ³  ³  ³  ÃÄglcd_writeByte  0/76  Ram=2
+   ³  ³  ³  ³  ÃÄglcd_readByte  0/70  Ram=2
+   ³  ³  ³  ³  ÃÄglcd_readByte  0/70  Ram=2
+   ³  ³  ³  ³  ÃÄglcd_writeByte  0/76  Ram=2
+   ³  ³  ³  ³  ÀÄglcd_writeByte  0/76  Ram=2
+   ³  ³  ³  ÃÄglcd_line  0/290  Ram=17
+   ³  ³  ³  ³  ÃÄglcd_pixel  0/212  Ram=7
+   ³  ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ³  ÀÄglcd_pixel  0/212  Ram=7
+   ³  ³  ³  ³     ÀÄ*
+   ³  ³  ³  ÃÄglcd_line  0/290  Ram=17
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÃÄglcd_line  0/290  Ram=17
+   ³  ³  ³  ³  ÀÄ*
+   ³  ³  ³  ÀÄglcd_line  0/290  Ram=17
+   ³  ³  ³     ÀÄ*
+   ³  ³  ÃÄ@const841  0/26  Ram=0
+   ³  ³  ÃÄglcd_text57  0/370  Ram=20
+   ³  ³  ³  ÃÄ@const752  0/272  Ram=0
+   ³  ³  ³  ÃÄ@const756  0/236  Ram=0
+   ³  ³  ³  ÀÄglcd_pixel  0/212  Ram=7
+   ³  ³  ³     ÀÄ*
+   ³  ³  ÃÄ@const843  0/28  Ram=0
+   ³  ³  ÃÄglcd_text57  0/370  Ram=20
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄ@const844  0/30  Ram=0
+   ³  ³  ÃÄglcd_text57  0/370  Ram=20
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄ@const845  0/28  Ram=0
+   ³  ³  ÃÄglcd_text57  0/370  Ram=20
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÃÄ@const846  0/30  Ram=0
+   ³  ³  ÃÄglcd_text57  0/370  Ram=20
+   ³  ³  ³  ÀÄ*
+   ³  ³  ÀÄglcd_text57  0/370  Ram=20
+   ³  ³     ÀÄ*
+   ³  ÃÄdibujar_menu  0/314  Ram=20
+   ³  ³  ÀÄ*
+   ³  ÃÄ@delay_ms1  0/40  Ram=1
+   ³  ÃÄdibujar_menu  0/314  Ram=20
+   ³  ³  ÀÄ*
+   ³  ÃÄ@delay_ms1  0/40  Ram=1
+   ³  ÃÄglcd_rect  0/182  Ram=11
+   ³  ³  ÀÄ*
+   ³  ÃÄ@delay_ms1  0/40  Ram=1
+   ³  ÀÄdibujar_menu  0/314  Ram=20
+   ³     ÀÄ*
+   ÀÄtimer0_isr  0/92  Ram=1
+      ÃÄ@const831  0/48  Ram=0
+      ÀÄ@const834  0/48  Ram=0

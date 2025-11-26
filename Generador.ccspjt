@@ -1,0 +1,36 @@
+[PROJECT]
+Target=Generador.hex
+Processor_Text=PIC18F4550
+CCSVersion=5.121d
+Compiler=PCH
+[Target Data]
+FileList=Generador.c
+[Generador.c]
+Type=4
+[mru-list]
+1=Generador.c
+[Units]
+Count=1
+1=Generador (main)
+
+[defines]
+buildcount=1
+
+[ProjectLog]
+Days=1
+D1=25-11-2025
+D1_L=10
+D1_L1=[82713]Stopped Editing.
+D1_L2=[83521]Started Editing.
+D1_L3=[83829]Stopped Editing.
+D1_L4=[84229]Started Editing.
+D1_L5=[84529]Stopped Editing.
+D1_L6=[84859]Started Editing.
+D1_L7=[85159]Stopped Editing.
+D1_L8=[85509]Started Editing.
+D1_L9=[85880]Stopped Editing.
+TotalEdit=7
+TotalDebug=0
+D1_E=7
+D1_D=0
+D1_L10=[85880]Project Closed.

@@ -1,0 +1,68 @@
+
+ROM used:   2948/32768 (9%)
+            2948/32768 (9%) including unused fragments
+
+            1.5 Average locations per line
+            9.9 Average locations per statement
+
+RAM used:   29/2048 (1%) at main() level
+            80/2048 (4%) worst case
+
+Stack used: 7 worst case (5 in main + 2 for interrupts)
+Stack size: 31
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+  114    58  20  Generador.c
+  881     0   0  ..\..\..\..\..\Program Files (x86)\PICCDEMO\Devices\18F4550.h
+  444    76  26  ..\..\..\..\..\Program Files (x86)\PICCDEMO\Drivers\HDM64GS12.c
+  555   163  55  ..\..\..\..\..\Program Files (x86)\PICCDEMO\Drivers\graphics.c
+----- -----
+ 1994   297 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     40   1    1             @delay_ms1
+0    124   2    1    555  3.4  glcd_init
+0    212   4    7    779  7.2  glcd_pixel
+0    106   2    4    506  4.8  glcd_fillScreen
+0     76   1    2    307  2.8  glcd_writeByte
+0     70   1    2    318  2.8  glcd_readByte
+0    272   5    0             @const752
+0    236   4    0             @const756
+0    290   5   17   1519  9.2  glcd_line
+0    182   3   11   1071  6.1  glcd_rect
+0    370   6   20   1587 11.7  glcd_text57
+0     48   1    0             @const831
+0     48   1    0             @const834
+0     92   2    1    412  5.2  timer0_isr
+0    314   5   20    688  3.1  dibujar_menu
+0     26   0    0             @const841
+0     28   0    0             @const843
+0     30   1    0             @const844
+0     28   0    0             @const845
+0     30   1    0             @const846
+0    156   3    2    901  6.3  MAIN
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               11
+    Statements              297
+    Comments                560
+    Volume (V)              13277
+    Difficulty (D)          61.9
+    Effort to implement (E) 821619
+    Time to implement (T)   12 hours, 41 minutes
+    Est Delivered Bugs (B)  3
+    Cyclomatic Complexity   41
+    Maintainability (MI)    30
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-00006     0  4  
+00008-000AC   166  0  
+000AE-07FFE  2778  29816  
+
+
+

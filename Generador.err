@@ -1,0 +1,4 @@
+Compiling C:\Users\sebas\OneDrive\Escritorio\Sistemas digitales\Generador on 25-nov.-25 at 23:48
+>>> Warning 242 "C:\Program Files (x86)\PICCDEMO\Drivers\graphics.c" Line 524(21,22): May be missing a break
+>>> Warning 205 "C:\Users\sebas\OneDrive\Escritorio\Sistemas digitales\Generador.c" Line 95(1,1): Unsigned variable is never less than zero
+>>> Warning 204 "C:\Users\sebas\OneDrive\Escritorio\Sistemas digitales\Generador.c" Line 95(1,1): Condition always FALSE
